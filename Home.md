@@ -8,3 +8,17 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 
 ## Présentation rapide des différents fichiers :
 
+### 1. [App.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/1.-app.js)
+
+### 2. [Controller.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/2.-controller.js)
+
+### 3. [Helpers.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/3.-helpers.js)
+
+### 4. [Model.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/4.-model.js)
+
+### 5. [Store.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/5.-store.js)
+
+### 6. [Template.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/6.-template.js)
+
+### 7. [View.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/7.-view.js)
+
