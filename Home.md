@@ -59,9 +59,11 @@ this.controller = new app.Controller(this.model, this.view);
 this.model = new app.Model(this.storage);
 ```
 
+* Gère la logique de l'application.
+
 ### 5. [Store.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/5.-store.js)
 
-Store.js s'occupe de la sauvegarde des tâches ajoutées dans le localStorage du navigateur.
+* Store.js s'occupe de la sauvegarde des tâches ajoutées dans le localStorage du navigateur.
 
 ### 6. [Template.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/6.-template.js)
 
