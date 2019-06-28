@@ -1,4 +1,4 @@
 # [Home](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki)
-## Détails
+### Détails
 # Présentation
-## Détails
+### Détails
