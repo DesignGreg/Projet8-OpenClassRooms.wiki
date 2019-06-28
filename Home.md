@@ -4,4 +4,4 @@ Cette application permet à l'utilisateur de créer des tâches les unes à la s
 
 C'est une application simple et rapide réalisée avec JavaScript Vanilla.
 
-Cette documentation technique destinée aux développeurs ([ici pour la documentation utilisateur](https://github.com/DesignGreg/Projet8-OpenClassRooms/blob/master/Documentations%20-%20%C3%A9tape%204/Doc%20utilisateur/Documentation%20utilisateur.pdf) vous permettra de vous approprier le code afin de modifier ou d'améliorer l'application actuelle.
+Cette documentation technique destinée aux développeurs ([ici pour la documentation utilisateur](https://github.com/DesignGreg/Projet8-OpenClassRooms/blob/master/Documentations%20-%20%C3%A9tape%204/Doc%20utilisateur/Documentation%20utilisateur.pdf)) vous permettra de vous approprier le code afin de modifier ou d'améliorer l'application actuelle.
