@@ -20,5 +20,7 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 
 ### 6. [Template.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/6.-template.js)
 
+* Template.js est le fichier de template pour l'application et est utilisé dans View.js
+
 ### 7. [View.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/7.-view.js)
 
