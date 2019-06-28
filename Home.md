@@ -10,9 +10,8 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 
 ### 1. [App.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/1.-app.js)
 
-App.js utilise les autres fichiers, à la manière d'une application Vue.
-
-Le code visible ici montrer l'architecture globale de l'application.
+App.js utilise les autres fichiers à la manière d'une application Vue.
+Le code visible ici montre l'architecture globale de l'application.
 
 ```
 /*global app, $on */
@@ -48,7 +47,11 @@ Le code visible ici montrer l'architecture globale de l'application.
 this.controller = new app.Controller(this.model, this.view);
 ```
 
+* Intermédiaire entre l'interface utilisateur (View.js) et la logique du programme (Model.js).
+
 ### 3. [Helpers.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/3.-helpers.js)
+
+* Contient quelques fonctions helpers.
 
 ### 4. [Model.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/4.-model.js)
 
@@ -57,6 +60,8 @@ this.model = new app.Model(this.storage);
 ```
 
 ### 5. [Store.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/5.-store.js)
+
+Store.js s'occupe de la sauvegarde des tâches ajoutées dans le localStorage du navigateur.
 
 ### 6. [Template.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/6.-template.js)
 
