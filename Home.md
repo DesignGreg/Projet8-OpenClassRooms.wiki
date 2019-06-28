@@ -10,6 +10,10 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 
 ### 1. [App.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/1.-app.js)
 
+App.js utilise les autres fichiers, à la manière d'une application Vue.
+
+Le code visible ici montrer l'architecture globale de l'application.
+
 ```
 function Todo(name) {
 		this.storage = new app.Store(name);
@@ -31,9 +35,17 @@ function Todo(name) {
 
 ### 2. [Controller.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/2.-controller.js)
 
+```
+this.controller = new app.Controller(this.model, this.view);
+```
+
 ### 3. [Helpers.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/3.-helpers.js)
 
 ### 4. [Model.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/4.-model.js)
+
+```
+this.model = new app.Model(this.storage);
+```
 
 ### 5. [Store.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/5.-store.js)
 
@@ -42,6 +54,10 @@ function Todo(name) {
 * Template.js est le fichier de template pour l'application et est utilisé dans View.js
 
 ### 7. [View.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/7.-view.js)
+
+```
+this.view = new app.View(this.template);
+```
 
 * View.js gère l'interface utilisateur et le rendu des actions effectuées.
 
