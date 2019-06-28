@@ -6,9 +6,28 @@ C'est une application simple et rapide réalisée avec JavaScript Vanilla.
 
 Cette documentation technique destinée aux développeurs ([_ici pour la documentation utilisateur_](https://github.com/DesignGreg/Projet8-OpenClassRooms/blob/master/Documentations%20-%20%C3%A9tape%204/Doc%20utilisateur/Documentation%20utilisateur.pdf)) vous permettra de vous approprier le code afin de modifier ou d'améliorer l'application actuelle.
 
-## Présentation rapide des différents fichiers :
+## Présentation rapide des différents fichiers
 
 ### 1. [App.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/1.-app.js)
+
+```
+function Todo(name) {
+		this.storage = new app.Store(name);
+		this.model = new app.Model(this.storage);
+		this.template = new app.Template();
+		this.view = new app.View(this.template);
+		this.controller = new app.Controller(this.model, this.view);
+	}
+
+	var todo = new Todo('todos-vanillajs');
+
+	function setView() {
+		todo.controller.setView(document.location.hash);
+	}
+	$on(window, 'load', setView);
+	$on(window, 'hashchange', setView);
+})();
+```
 
 ### 2. [Controller.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/2.-controller.js)
 
@@ -23,4 +42,6 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 * Template.js est le fichier de template pour l'application et est utilisé dans View.js
 
 ### 7. [View.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/7.-view.js)
+
+* View.js gère l'interface utilisateur et le rendu des actions effectuées.
 
