@@ -12,7 +12,7 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 
 ```diff
 /*global app, $on */
-+ (function () {
++(function () {
 	'use strict';
 
 	/**
