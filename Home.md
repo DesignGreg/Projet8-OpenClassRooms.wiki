@@ -9,12 +9,12 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 ## Présentation rapide des différents fichiers
 
 ### 1. [App.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/1.-app.js)
-
-App.js utilise les autres fichiers à la manière d'une application Vue.
+diff
++ App.js utilise les autres fichiers à la manière d'une application Vue.
 Le code visible ici montre l'architecture globale de l'application.
 
-```diff
-+ /*global app, $on */
+```
+/*global app, $on */
 (function () {
 	'use strict';
 
