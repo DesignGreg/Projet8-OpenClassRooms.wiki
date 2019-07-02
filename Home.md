@@ -76,4 +76,3 @@ this.view = new app.View(this.template);
 ```
 
 &#x1F4D8; _View.js gère l'interface utilisateur et le rendu des actions effectuées._
-
