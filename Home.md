@@ -10,10 +10,7 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 
 ### 1. [App.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/1.-app.js)
 
-App.js utilise les autres fichiers à la manière d'une application Vue.
-Le code visible ici montre l'architecture globale de l'application.
-
-```
+```diff
 /*global app, $on */
 (function () {
 	'use strict';
@@ -24,14 +21,14 @@ Le code visible ici montre l'architecture globale de l'application.
 	 * @param {string} name The name of your new to do list.
 	 */
 	function Todo(name) {
-		this.storage = new app.Store(name);
-		this.model = new app.Model(this.storage);
-		this.template = new app.Template();
-		this.view = new app.View(this.template);
-		this.controller = new app.Controller(this.model, this.view);
+		- this.storage = new app.Store(name);
+		- this.model = new app.Model(this.storage);
+		- this.template = new app.Template();
+		- this.view = new app.View(this.template);
+		- this.controller = new app.Controller(this.model, this.view);
 	}
 
-	var todo = new Todo('todos-vanillajs');
+	+ var todo = new Todo('todos-vanillajs');
 
 	function setView() {
 		todo.controller.setView(document.location.hash);
@@ -41,17 +38,20 @@ Le code visible ici montre l'architecture globale de l'application.
 })();
 ```
 
+&#x1F4D8; _App.js utilise les autres fichiers à la manière d'une application Vue._
+_Le code visible ici montre l'architecture globale de l'application._
+
 ### 2. [Controller.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/2.-controller.js)
 
 ```
 this.controller = new app.Controller(this.model, this.view);
 ```
 
-* Intermédiaire entre l'interface utilisateur (View.js) et la logique du programme (Model.js).
+&#x1F4D8; _Intermédiaire entre l'interface utilisateur (View.js) et la logique du programme (Model.js)._
 
 ### 3. [Helpers.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/3.-helpers.js)
 
-* Contient quelques fonctions helpers.
+&#x1F4D8; _Contient quelques fonctions helpers._
 
 ### 4. [Model.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/4.-model.js)
 
@@ -59,15 +59,15 @@ this.controller = new app.Controller(this.model, this.view);
 this.model = new app.Model(this.storage);
 ```
 
-* Gère la logique de l'application.
+&#x1F4D8; _Gère la logique de l'application._
 
 ### 5. [Store.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/5.-store.js)
 
-* Store.js s'occupe de la sauvegarde des tâches ajoutées dans le localStorage du navigateur.
+&#x1F4D8; _Store.js s'occupe de la sauvegarde des tâches ajoutées dans le localStorage du navigateur._
 
 ### 6. [Template.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/6.-template.js)
 
-* Template.js est le fichier de template pour l'application et est utilisé dans View.js
+&#x1F4D8; _Template.js est le fichier de template pour l'application et est utilisé dans View.js_
 
 ### 7. [View.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/7.-view.js)
 
@@ -75,5 +75,5 @@ this.model = new app.Model(this.storage);
 this.view = new app.View(this.template);
 ```
 
-* View.js gère l'interface utilisateur et le rendu des actions effectuées.
+&#x1F4D8; _View.js gère l'interface utilisateur et le rendu des actions effectuées._
 
