@@ -10,9 +10,9 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 
 ### 1. [App.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/1.-app.js)
 
-```diff
+```
 /*global app, $on */
-+(function () {
+(function () {
 	'use strict';
 
 	/**
@@ -21,14 +21,14 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 	 * @param {string} name The name of your new to do list.
 	 */
 	function Todo(name) {
-		- this.storage = new app.Store(name);
-		- this.model = new app.Model(this.storage);
-		- this.template = new app.Template();
-		- this.view = new app.View(this.template);
-		- this.controller = new app.Controller(this.model, this.view);
+		this.storage = new app.Store(name);
+		this.model = new app.Model(this.storage);
+		this.template = new app.Template();
+		this.view = new app.View(this.template);
+		this.controller = new app.Controller(this.model, this.view);
 	}
 
-	+ var todo = new Todo('todos-vanillajs');
+	var todo = new Todo('todos-vanillajs');
 
 	function setView() {
 		todo.controller.setView(document.location.hash);
