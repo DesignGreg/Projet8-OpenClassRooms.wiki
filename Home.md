@@ -13,8 +13,8 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 App.js utilise les autres fichiers à la manière d'une application Vue.
 Le code visible ici montre l'architecture globale de l'application.
 
-```
-/*global app, $on */
+```diff
++ /*global app, $on */
 (function () {
 	'use strict';
 
