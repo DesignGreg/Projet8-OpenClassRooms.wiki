@@ -2,8 +2,6 @@
 
 Cette application permet à l'utilisateur de créer des tâches les unes à la suite des autres (ToDo List), de les modifier, de les marquer comme complétées, et de les supprimer.
 
-&#x1F4D8;
-
 C'est une application simple et rapide réalisée avec JavaScript Vanilla.
 
 Cette documentation technique destinée aux développeurs ([_ici pour la documentation utilisateur_](https://github.com/DesignGreg/Projet8-OpenClassRooms/blob/master/Documentations%20-%20%C3%A9tape%204/Doc%20utilisateur/Documentation%20utilisateur.pdf)) vous permettra de vous approprier le code afin de modifier ou d'améliorer l'application actuelle.
