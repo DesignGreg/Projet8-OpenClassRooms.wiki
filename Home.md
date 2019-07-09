@@ -38,6 +38,8 @@ Cette documentation technique destinée aux développeurs ([_ici pour la documen
 })();
 ```
 
+Le code de chaque fichier est inclut au sein d'une fonction IIFE, ainsi le code est propre à chaque fichier et non global.
+
 &#x1F4D8; _App.js utilise les autres fichiers à la manière d'une application Vue._
 _Le code visible ici montre l'architecture globale de l'application._
 
