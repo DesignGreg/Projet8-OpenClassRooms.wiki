@@ -59,7 +59,7 @@ this.controller = new app.Controller(this.model, this.view);
 this.model = new app.Model(this.storage);
 ```
 
-&#x1F4D8; _C'est la structure des données, appel le système de persistance/stockage, ici Store.js._
+&#x1F4D8; _C'est la structure des données, appelle le système de persistance/stockage, ici Store.js._
 
 ### 5. [Store.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/5.-store.js)
 
