@@ -63,7 +63,7 @@ this.model = new app.Model(this.storage);
 
 ### 5. [Store.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/5.-store.js)
 
-&#x1F4D8; _Store.js s'occupe de la sauvegarde des tâches (item) ajoutées dans le localStorage du navigateur._
+&#x1F4D8; _Store.js s'occupe de la sauvegarde des tâches (item) qui ajoutées dans le localStorage du navigateur._
 
 ### 6. [Template.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/6.-template.js)
 
