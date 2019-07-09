@@ -47,11 +47,11 @@ _Le code visible ici montre l'architecture globale de l'application._
 this.controller = new app.Controller(this.model, this.view);
 ```
 
-&#x1F4D8; _Intermédiaire entre l'interface utilisateur (View.js) et la logique du programme (Model.js)._
+&#x1F4D8; _Logique métier et intermédiaire entre l'interface utilisateur (View.js) et la structure des données (Model.js)._
 
 ### 3. [Helpers.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/3.-helpers.js)
 
-&#x1F4D8; _Contient quelques fonctions helpers._
+&#x1F4D8; _Contient quelques fonctions helpers utilisées dans View.js._
 
 ### 4. [Model.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/4.-model.js)
 
@@ -59,15 +59,15 @@ this.controller = new app.Controller(this.model, this.view);
 this.model = new app.Model(this.storage);
 ```
 
-&#x1F4D8; _Gère la logique de l'application._
+&#x1F4D8; _C'est la structure des données, appel le système de persistance/stockage, ici Store.js._
 
 ### 5. [Store.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/5.-store.js)
 
-&#x1F4D8; _Store.js s'occupe de la sauvegarde des tâches ajoutées dans le localStorage du navigateur._
+&#x1F4D8; _Store.js s'occupe de la sauvegarde des tâches (item) ajoutées dans le localStorage du navigateur._
 
 ### 6. [Template.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/6.-template.js)
 
-&#x1F4D8; _Template.js est le fichier de template pour l'application et est utilisé dans View.js_
+&#x1F4D8; _Contient les fonctions qui génèrent le template HTML pour l'application, et est utilisé par View.js_
 
 ### 7. [View.js](https://github.com/DesignGreg/Projet8-OpenClassRooms/wiki/7.-view.js)
 
