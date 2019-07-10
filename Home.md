@@ -81,6 +81,8 @@ this.view = new app.View(this.template);
 
 ## Schémas expliquant le fonctionnement des actions principales
 
+[Les schémas sont disponibles ici.](https://github.com/DesignGreg/Projet8-OpenClassRooms/tree/master/Documentations%20-%20%C3%A9tape%204/Doc%20technique%20-%20sch%C3%A9mas)
+
 ![Ajout d'un item](https://raw.githubusercontent.com/DesignGreg/Projet8-OpenClassRooms/master/Documentations%20-%20%C3%A9tape%204/Doc%20technique%20-%20sch%C3%A9mas/Ajout%20d'un%20item.jpg)  
   
 ***
