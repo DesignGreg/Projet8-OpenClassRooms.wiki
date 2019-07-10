@@ -78,3 +78,13 @@ this.view = new app.View(this.template);
 ```
 
 &#x1F4D8; _View.js gère l'interface utilisateur et le rendu des actions effectuées._
+
+## Schémas expliquant le fonctionnement des actions principales
+
+![Affichage des items](https://raw.githubusercontent.com/DesignGreg/Projet8-OpenClassRooms/master/Documentations%20-%20%C3%A9tape%204/Doc%20technique%20-%20sch%C3%A9mas/Affichage%20des%20items.jpg)
+
+![Ajout d'un item](https://raw.githubusercontent.com/DesignGreg/Projet8-OpenClassRooms/master/Documentations%20-%20%C3%A9tape%204/Doc%20technique%20-%20sch%C3%A9mas/Ajout%20d'un%20item.jpg)
+
+![Modification d'un item](https://raw.githubusercontent.com/DesignGreg/Projet8-OpenClassRooms/master/Documentations%20-%20%C3%A9tape%204/Doc%20technique%20-%20sch%C3%A9mas/Modification%20d'un%20item.jpg)
+
+![Suppression d'un item](https://raw.githubusercontent.com/DesignGreg/Projet8-OpenClassRooms/master/Documentations%20-%20%C3%A9tape%204/Doc%20technique%20-%20sch%C3%A9mas/Suppression%20d'un%20item.jpg)
