@@ -89,7 +89,7 @@ this.view = new app.View(this.template);
   
 ***
 
-![Suppression d'un item](https://raw.githubusercontent.com/DesignGreg/Projet8-OpenClassRooms/master/Documentations%20-%20%C3%A9tape%204/Doc%20technique%20-%20sch%C3%A9mas/Suppression%20d'un%20item.jpg)  
+![Suppression d'un item](https://raw.githubusercontent.com/DesignGreg/Projet8-OpenClassRooms/master/Documentations%20-%20%C3%A9tape%204/Doc%20technique%20-%20sch%C3%A9mas/Suppression%20d'un%20item.jpg)
   
 ***
 
